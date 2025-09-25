@@ -1,0 +1,9 @@
+{
+  "name": "angular-tutorial",
+  "version": "1.0.0",
+  "dependencies": {
+    "@angular/core": "^12.0.0",
+    "@angular/common": "^12.0.0",
+    "@angular/platform-browser": "^12.0.0"
+  }
+}
